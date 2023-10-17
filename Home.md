@@ -73,3 +73,28 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 46 | 0 |  | TBD |  |  |  |  |  |
 | 47 | 0 |  | TBD |  |  |  |  |  |
 | 48 | 0 |  | TBD |  |  |  |  |  |
+
+### Orchestra Ensemble
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 48 | 0 |  | TBD |  |  |  |  |  |
+| 49 | 0 |  | TBD |  |  |  |  |  |
+| 50 | 0 |  | TBD |  |  |  |  |  |
+| 51 | 0 |  | TBD |  |  |  |  |  |
+| 52 | 0 |  | TBD |  |  |  |  |  |
+| 53 | 0 |  | TBD |  |  |  |  |  |
+| 54 | 0 |  | TBD |  |  |  |  |  |
+| 55 | 0 |  | TBD |  |  |  |  |  |
+| 56 | 0 |  | TBD |  |  |  |  |  |
+
+### Brass
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 57 | 0 |  | TBD |  |  |  |  |  |
+| 58 | 0 |  | TBD |  |  |  |  |  |
+| 59 | 0 |  | TBD |  |  |  |  |  |
+| 60 | 0 |  | TBD |  |  |  |  |  |
+| 61 | 0 |  | TBD |  |  |  |  |  |
+| 62 | 0 |  | TBD |  |  |  |  |  |
+| 63 | 0 |  | TBD |  |  |  |  |  |
+| 64 | 0 |  | TBD |  |  |  |  |  |
