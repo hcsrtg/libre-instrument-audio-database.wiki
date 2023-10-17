@@ -102,14 +102,38 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Reed
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 65 | 0 |  | TBD |  |  |  |  |  |
+| 66 | 0 |  | TBD |  |  |  |  |  |
+| 67 | 0 |  | TBD |  |  |  |  |  |
+| 68 | 0 |  | TBD |  |  |  |  |  |
+| 69 | 0 |  | TBD |  |  |  |  |  |
+| 70 | 0 |  | TBD |  |  |  |  |  |
+| 71 | 0 |  | TBD |  |  |  |  |  |
+| 72 | 0 |  | TBD |  |  |  |  |  |
 
 ### Wind
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 73 | 0 |  | TBD |  |  |  |  |  |
+| 74 | 0 |  | TBD |  |  |  |  |  |
+| 75 | 0 |  | TBD |  |  |  |  |  |
+| 76 | 0 |  | TBD |  |  |  |  |  |
+| 77 | 0 |  | TBD |  |  |  |  |  |
+| 78 | 0 |  | TBD |  |  |  |  |  |
+| 79 | 0 |  | TBD |  |  |  |  |  |
+| 80 | 0 |  | TBD |  |  |  |  |  |
 
 ### Synth Lead
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 81 | 0 |  | TBD |  |  |  |  |  |
+| 82 | 0 |  | TBD |  |  |  |  |  |
+| 83 | 0 |  | TBD |  |  |  |  |  |
+| 84 | 0 |  | TBD |  |  |  |  |  |
+| 85 | 0 |  | TBD |  |  |  |  |  |
+| 86 | 0 |  | TBD |  |  |  |  |  |
+| 87 | 0 |  | TBD |  |  |  |  |  |
+| 88 | 0 |  | TBD |  |  |  |  |  |
 
 ### Synth Pad
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
