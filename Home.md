@@ -25,3 +25,15 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 14 | 0 |  | TBD |  |  |  |  |  |
 | 15 | 0 |  | TBD |  |  |  |  |  |
 | 16 | 0 |  | TBD |  |  |  |  |  |
+
+### Organ
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 17 | 0 |  | TBD |  |  |  |  |  |
+| 18 | 0 |  | TBD |  |  |  |  |  |
+| 19 | 0 |  | TBD |  |  |  |  |  |
+| 20 | 0 |  | TBD |  |  |  |  |  |
+| 21 | 0 |  | TBD |  |  |  |  |  |
+| 22 | 0 |  | TBD |  |  |  |  |  |
+| 23 | 0 |  | TBD |  |  |  |  |  |
+| 24 | 0 |  | TBD |  |  |  |  |  |
