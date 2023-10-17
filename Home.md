@@ -127,38 +127,38 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Synth Lead
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 81 | 0 |  | TBD |  |  |  |  |  |
-| 82 | 0 |  | TBD |  |  |  |  |  |
-| 83 | 0 |  | TBD |  |  |  |  |  |
-| 84 | 0 |  | TBD |  |  |  |  |  |
-| 85 | 0 |  | TBD |  |  |  |  |  |
-| 86 | 0 |  | TBD |  |  |  |  |  |
-| 87 | 0 |  | TBD |  |  |  |  |  |
-| 88 | 0 |  | TBD |  |  |  |  |  |
+| 81 | 0 | Square Lead | TBD |  |  |  |  |  |
+| 82 | 0 | Saw Lead | TBD |  |  |  |  |  |
+| 83 | 0 | Synth Calliope | TBD |  |  |  |  |  |
+| 84 | 0 | Chiffer Lead | TBD |  |  |  |  |  |
+| 85 | 0 | Charang | TBD |  |  |  |  |  |
+| 86 | 0 | Solo Synth Vox | TBD |  |  |  |  |  |
+| 87 | 0 | 5th Saw Wave | TBD |  |  |  |  |  |
+| 88 | 0 | Bass and Lead | TBD |  |  |  |  |  |
 
 ### Synth Pad
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 89 | 0 |  | TBD |  |  |  |  |  |
-| 90 | 0 |  | TBD |  |  |  |  |  |
-| 91 | 0 |  | TBD |  |  |  |  |  |
-| 92 | 0 |  | TBD |  |  |  |  |  |
-| 93 | 0 |  | TBD |  |  |  |  |  |
-| 94 | 0 |  | TBD |  |  |  |  |  |
-| 95 | 0 |  | TBD |  |  |  |  |  |
-| 96 | 0 |  | TBD |  |  |  |  |  |
+| 89 | 0 | Fantasia Pad | TBD |  |  |  |  |  |
+| 90 | 0 | Warm Pad | TBD |  |  |  |  |  |
+| 91 | 0 | Polysynth Pad | TBD |  |  |  |  |  |
+| 92 | 0 | Space Voice Pad | TBD |  |  |  |  |  |
+| 93 | 0 | Bowed Glass Pad | TBD |  |  |  |  |  |
+| 94 | 0 | Metal Pad | TBD |  |  |  |  |  |
+| 95 | 0 | Halo Pad | TBD |  |  |  |  |  |
+| 96 | 0 | Sweep Pad | TBD |  |  |  |  |  |
 
 ### Synth Sound FX
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 97 | 0 |  | TBD |  |  |  |  |  |
-| 98 | 0 |  | TBD |  |  |  |  |  |
-| 99 | 0 |  | TBD |  |  |  |  |  |
-| 100 | 0 |  | TBD |  |  |  |  |  |
-| 101 | 0 |  | TBD |  |  |  |  |  |
-| 102 | 0 |  | TBD |  |  |  |  |  |
-| 103 | 0 |  | TBD |  |  |  |  |  |
-| 104 | 0 |  | TBD |  |  |  |  |  |
+| 97 | 0 | Ice Rain | TBD |  |  |  |  |  |
+| 98 | 0 | Soundtrack | TBD |  |  |  |  |  |
+| 99 | 0 | Crystal | TBD |  |  |  |  |  |
+| 100 | 0 | Atmosphere | TBD |  |  |  |  |  |
+| 101 | 0 | Brightness | TBD |  |  |  |  |  |
+| 102 | 0 | Goblin | TBD |  |  |  |  |  |
+| 103 | 0 | Echo Drops | TBD |  |  |  |  |  |
+| 104 | 0 | Star Theme | TBD |  |  |  |  |  |
 
 ### Ethnic
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
