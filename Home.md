@@ -4,7 +4,7 @@ Accepted licenses:
 * Public Domain
 * Public Domain Mark
 * CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
-* BSD Zero Clause License
+* Maybe BSD Zero Clause License
 * Maybe Unlicense
 * Maybe WTFPL
 
