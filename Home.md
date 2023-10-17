@@ -37,3 +37,16 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 22 | 0 |  | TBD |  |  |  |  |  |
 | 23 | 0 |  | TBD |  |  |  |  |  |
 | 24 | 0 |  | TBD |  |  |  |  |  |
+
+### Guitar
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 25 | 0 |  | TBD |  |  |  |  |  |
+| 26 | 0 |  | TBD |  |  |  |  |  |
+| 27 | 0 |  | TBD |  |  |  |  |  |
+| 28 | 0 |  | TBD |  |  |  |  |  |
+| 29 | 0 |  | TBD |  |  |  |  |  |
+| 30 | 0 |  | TBD |  |  |  |  |  |
+| 31 | 0 |  | TBD |  |  |  |  |  |
+| 32 | 0 |  | TBD |  |  |  |  |  |
+| 33 | 0 |  | TBD |  |  |  |  |  |
