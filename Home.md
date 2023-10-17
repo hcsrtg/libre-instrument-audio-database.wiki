@@ -25,7 +25,7 @@ Accepted licenses:
 ### Chromatic Percussion
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
-| 9 | 0 | Celesta | ? | CC0 | Macsat-Rd | https://freesound.org/people/Macsat-Rd/packs/23781/ |  |  |
+| 9 | 0 | Celesta | ? | CC0 | Macsat-Rd (Renamed stamperdam?) | https://freesound.org/people/Macsat-Rd/packs/23781/ |  |  |
 | 10 | 0 | Glockenspiel | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Glockenspiel |  | ✅ |
 | 11 | 0 | Music Box | TBD |  |  |  |  |  |
 | 12 | 0 | Vibraphone | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Vibraphone |  | ✅ |
