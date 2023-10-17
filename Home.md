@@ -11,7 +11,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 4 | 0 | Honky-Tonk Piano | TBD |  |  |  |  |  |
 | 5 | 0 | Rhodes Piano | ❌ |  |  |  |  |  |
 | 6 | 0 | Chorused Electric Piano | TBD |  |  |  |  |  |
-| 7 | 0 | Harpsichord | TBD |  | Versilian Studios LLC. |  |  |  |
+| 7 | 0 | Harpsichord | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Harpsichord%2C%20Italian |  |  |
 | 8 | 0 | Electric Clavichord | ❌ |  |  |  |  |  |
 
 ### Chromatic Percussion
@@ -35,19 +35,19 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 20 | 0 | Church Organ | TBD |  |  |  |  |  |
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
 | 22 | 0 | Musette Accordion | WIP |  |  |  |  |  |
-| 23 | 0 | Harmonica | TBD |  | Versilian Studios LLC. |  |  |  |
+| 23 | 0 | Harmonica | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64 |  |  |
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
 ### Guitar
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 25 | 0 | Nylon-String Guitar | TBD |  | FreePats |  |  |  |
+| 25 | 0 | Nylon-String Guitar | TBD |  | FreePats | https://freepats.zenvoid.org/Guitar/acoustic-guitar.html |  |  |
 | 26 | 0 | Steel-String Guitar | TBD |  |  |  |  |  |
 | 27 | 0 | Jazz Guitar| ❌? |  |  |  |  |  |
-| 28 | 0 | Clean Electric Guitar | TBD |  | FreePats |  |  |  |
+| 28 | 0 | Clean Electric Guitar | TBD |  | FreePats | https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html |  |  |
 | 29 | 0 | Muted Electric Guitar | TBD |  |  |  |  |  |
 | 30 | 0 | Overdriven Guitar | TBD |  |  |  |  |  |
-| 31 | 0 | Distortion Guitar | TBD |  | FreePats |  |  |  |
+| 31 | 0 | Distortion Guitar | TBD |  | FreePats | https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html |  |  |
 | 32 | 0 | Electric Guitar Harmonics | TBD |  |  |  |  |  |
 
 ### Bass
@@ -65,13 +65,13 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Orchestra Solo
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 41 | 0 | Violin | TBD |  | Versilian Studios LLC. |  |  |  |
+| 41 | 0 | Violin | TBD | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin | Versilian Studios LLC. |  |  |  |
 | 42 | 0 | Viola | TBD |  |  |  |  |  |
-| 43 | 0 | Cello | TBD |  |  |  |  |  |
-| 44 | 0 | Contrabass | TBD |  | Versilian Studios LLC. |  |  |  |
+| 43 | 0 | Cello | TBD |  | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Contrabass |  |  |  |
+| 44 | 0 | Contrabass | TBD | Versilian Studios LLC. | Versilian Studios LLC. |  |  |  |
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
-| 46 | 0 | Pizzcato Strings | TBD |  |  |  |  |  |
-| 47 | 0 | Harp | TBD |  | Versilian Studios LLC. |  |  |  |
+| 46 | 0 | Pizzcato Strings | TBD | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz |  |  |  |
+| 47 | 0 | Harp | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Harp |  |  |
 | 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Membranophones/Struck%20Membranophones/Timpani%201 |  |  |
 
 ### Orchestra Ensemble
@@ -90,11 +90,11 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Brass
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 57 | 0 | Trumpet | TBD |  | Versilian Studios LLC. |  |  |  |
-| 58 | 0 | Trombone | TBD |  | Versilian Studios LLC. |  |  |  |
-| 59 | 0 | Tuba | TBD |  | Versilian Studios LLC. |  |  |  |
-| 60 | 0 | Muted Trumpet | TBD |  |  |  |  |  |
-| 61 | 0 | French Horn | TBD |  |  |  |  |  |
+| 57 | 0 | Trumpet | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet |  |  |
+| 58 | 0 | Trombone | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tenor%20Trombone |  |  |
+| 59 | 0 | Tuba | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tuba |  |  |
+| 60 | 0 | Muted Trumpet | TBD | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet/harmonM-sus |  |  |  |
+| 61 | 0 | French Horn | TBD | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/F%20Horn |  |  |  |
 | 62 | 0 | Brass Section 1 | ❌? |  |  |  |  |  |
 | 63 | 0 | Synth Brass 1 | TBD |  |  |  |  |  |
 | 64 | 0 | Synth Brass 2 | TBD |  |  |  |  |  |
@@ -117,12 +117,12 @@ This is a test repo of a wiki page to show an instrument audio database.
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 73 | 0 | Piccolo Flute | TBD |  | Versilian Studios LLC. |  |  |  |
 | 74 | 0 | Transverse Flute | TBD |  | Versilian Studios LLC. |  |  |  |
-| 75 | 0 | Recorder | TBD |  | Versilian Studios LLC. |  |  |  |
+| 75 | 0 | Recorder | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Soprano%20Recorder |  |  |
 | 76 | 0 | Pan Flute | WIP |  |  |  |  |  |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
 | 78 | 0 | Shakuhachi | DIY |  |  |  |  |  |
 | 79 | 0 | Whistle | TBD |  |  |  |  |  |
-| 80 | 0 | Ocarina | TBD |  | Versilian Studios LLC. |  |  |  |
+| 80 | 0 | Ocarina | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical |  |  |
 
 ### Synth Lead
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
