@@ -66,7 +66,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 41 | 0 | Violin | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin |  |  |
-| 42 | 0 | Viola | TBD |  |  |  |  |  |
+| 42 | 0 | Viola | ❌ |  |  |  |  |  |
 | 43 | 0 | Cello | TBD |  |  |  |  |  |
 | 44 | 0 | Contrabass | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Contrabass |  |  |
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
