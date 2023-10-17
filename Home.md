@@ -70,8 +70,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 43 | 0 | Cello | TBD |  |  |  |  |  |
 | 44 | 0 | Contrabass | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Contrabass |  | ✅ |
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
-| 46 | 0 | Pizzcato Strings | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz  
-| ✅ |
+| 46 | 0 | Pizzcato Strings | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz  |  | ✅ |
 | 47 | 0 | Harp | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Harp |  | ✅ |
 | 48 | 0 | Timpani | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Percussion/Timpani |  | ✅ |
 
