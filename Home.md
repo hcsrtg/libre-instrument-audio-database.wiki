@@ -91,7 +91,7 @@ Accepted licenses:
 | 52 | 0 | Synth Strings 2 | ✅ |  |  |  |  | ✅ |
 | 53 | 0 | Choir Aahs | TBD |  |  |  |  |  |
 | 54 | 0 | Voice Oohs | TBD |  |  |  |  |  |
-| 55 | 0 | Synth Voice | ✅ | CC0 | Stardream™ Audio |  |  | ✅ |
+| 55 | 0 | Synth Voice | ✅ | CC0 | Stardream™ Audio | https://musical-artifacts.com/artifacts/1843 |  | ✅ |
 | 56 | 0 | Orchestra Hit | TBD |  |  |  |  |  |
 
 
