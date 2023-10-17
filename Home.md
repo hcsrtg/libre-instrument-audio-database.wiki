@@ -36,7 +36,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
 | 22 | 0 | Musette Accordion | TBD |  |  |  |  |  |
 | 23 | 0 | Harmonica | TBD |  |  |  |  |  |
-| 24 | 0 | Bondoneon | TBD |  |  |  |  |  |
+| 24 | 0 | Bandoneon | TBD |  |  |  |  |  |
 
 ### Guitar
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
@@ -163,36 +163,35 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Ethnic
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 105 | 0 |  | TBD |  |  |  |  |  |
-| 106 | 0 |  | TBD |  |  |  |  |  |
-| 107 | 0 |  | TBD |  |  |  |  |  |
-| 108 | 0 |  | TBD |  |  |  |  |  |
-| 109 | 0 |  | TBD |  |  |  |  |  |
-| 110 | 0 |  | TBD |  |  |  |  |  |
-| 111 | 0 |  | TBD |  |  |  |  |  |
-| 112 | 0 |  | TBD |  |  |  |  |  |
+| 105 | 0 | Sitar | TBD |  |  |  |  |  |
+| 106 | 0 | Banjo | TBD |  |  |  |  |  |
+| 107 | 0 | Shamisen | TBD |  |  |  |  |  |
+| 108 | 0 | Koto (Large) | TBD |  |  |  |  |  |
+| 109 | 0 | Kalimba | TBD |  |  |  |  |  |
+| 110 | 0 | Bagpipe | TBD |  |  |  |  |  |
+| 111 | 0 | Fiddle | TBD |  |  |  |  |  |
+| 112 | 0 | Shanai | TBD |  |  |  |  |  |
 
 ### Percussive
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 112 | 0 |  | TBD |  |  |  |  |  |
-| 113 | 0 |  | TBD |  |  |  |  |  |
-| 114 | 0 |  | TBD |  |  |  |  |  |
-| 115 | 0 |  | TBD |  |  |  |  |  |
-| 116 | 0 |  | TBD |  |  |  |  |  |
-| 117 | 0 |  | TBD |  |  |  |  |  |
-| 118 | 0 |  | TBD |  |  |  |  |  |
-| 119 | 0 |  | TBD |  |  |  |  |  |
-| 120 | 0 |  | TBD |  |  |  |  |  |
+| 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
+| 114 | 0 | Agogo | TBD |  |  |  |  |  |
+| 115 | 0 | Steel Drums | TBD |  |  |  |  |  |
+| 116 | 0 | Wood Block | TBD |  |  |  |  |  |
+| 117 | 0 | Odaiko | TBD |  |  |  |  |  |
+| 118 | 0 | Melodic Tom 1 | TBD |  |  |  |  |  |
+| 119 | 0 | Synth Drum | TBD |  |  |  |  |  |
+| 120 | 0 | Reverse Cymbal | TBD |  |  |  |  |  |
 
 ### Sound Effect
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 121 | 0 |  | TBD |  |  |  |  |  |
-| 122 | 0 |  | TBD |  |  |  |  |  |
-| 123 | 0 |  | TBD |  |  |  |  |  |
-| 124 | 0 |  | TBD |  |  |  |  |  |
-| 125 | 0 |  | TBD |  |  |  |  |  |
-| 126 | 0 |  | TBD |  |  |  |  |  |
-| 127 | 0 |  | TBD |  |  |  |  |  |
-| 128 | 0 |  | TBD |  |  |  |  |  |
+| 121 | 0 | Guitar Fret Noise | TBD |  |  |  |  |  |
+| 122 | 0 | Breath Noise | TBD |  |  |  |  |  |
+| 123 | 0 | Seashore | TBD |  |  |  |  |  |
+| 124 | 0 | Bird | TBD |  |  |  |  |  |
+| 125 | 0 | Telephone 1 | TBD |  |  |  |  |  |
+| 126 | 0 | Helicopter | TBD |  |  |  |  |  |
+| 127 | 0 | Applause | TBD |  |  |  |  |  |
+| 128 | 0 | Gun Shot | TBD |  |  |  |  |  |
