@@ -1,8 +1,11 @@
 This is a test repo of a wiki page to show an instrument audio database. Instruments need public domain equivalent licenses to be approved.
+
 Accepted licenses:
-Public Domain
-Public Domain Mark
-CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
+* Public Domain
+* Public Domain Mark
+* CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
+* Maybe Unlicense
+* Maybe WTFPL
 
 # General MIDI 1
 
