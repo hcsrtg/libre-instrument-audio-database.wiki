@@ -72,7 +72,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
 | 46 | 0 | Pizzcato Strings | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz   |  |
 | 47 | 0 | Harp | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Harp |  |  |
-| 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Membranophones/Struck%20Membranophones/Timpani%201 |  |  |
+| 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Percussion/Timpani |  |  |
 
 ### Orchestra Ensemble
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
@@ -105,18 +105,18 @@ This is a test repo of a wiki page to show an instrument audio database.
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 65 | 0 | Soprano Saxophone | TBD |  |  |  |  |  |
 | 66 | 0 | Alto Saxophone | TBD |  |  |  |  |  |
-| 67 | 0 | Tenor Saxophone | TBD |  | Versilian Studios LLC. |  |  |  |
+| 67 | 0 | Tenor Saxophone | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone |  |  |
 | 68 | 0 | Baritone Saxophone | TBD |  |  |  |  |  |
-| 69 | 0 | Oboe | TBD |  | Versilian Studios LLC. |  |  |  |
+| 69 | 0 | Oboe | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Oboe |  |  |
 | 70 | 0 | English Horn / Cor Anglais | ❌ |  |  |  |  |  |
-| 71 | 0 | Bassoon | TBD |  | Versilian Studios LLC. |  |  |  |
-| 72 | 0 | Clarinet | TBD |  | Versilian Studios LLC. |  |  |  |
+| 71 | 0 | Bassoon | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Bassoon |  |  |
+| 72 | 0 | Clarinet | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Clarinet |  |  |
 
 ### Wind
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 73 | 0 | Piccolo Flute | TBD |  | Versilian Studios LLC. |  |  |  |
-| 74 | 0 | Transverse Flute | TBD |  | Versilian Studios LLC. |  |  |  |
+| 73 | 0 | Piccolo Flute | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Piccolo |  |  |
+| 74 | 0 | Transverse Flute | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Flute |  |  |
 | 75 | 0 | Recorder | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Soprano%20Recorder |  |  |
 | 76 | 0 | Pan Flute | WIP |  |  |  |  |  |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
@@ -167,7 +167,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 106 | 0 | Banjo | TBD |  |  |  |  |  |
 | 107 | 0 | Shamisen | DIY |  |  |  |  |  |
 | 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
-| 109 | 0 | Kalimba | TBD |  | Versilian Studios LLC. |  |  |  |
+| 109 | 0 | Kalimba | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Plucked%20Idiophones |  |  |
 | 110 | 0 | Bagpipe | TBD |  | Gilles Sadowski | https://freepats.zenvoid.org/Ethnic/bagpipe.html |  |  |
 | 111 | 0 | Fiddle | ❌? |  |  |  |  |  |
 | 112 | 0 | Shanai | TBD |  |  |  |  |  |
