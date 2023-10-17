@@ -106,7 +106,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 65 | 0 | Soprano Saxophone | TBD |  |  |  |  |  |
 | 66 | 0 | Alto Saxophone | TBD |  |  |  |  |  |
 | 67 | 0 | Tenor Saxophone | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone |  |  |
-| 68 | 0 | Baritone Saxophone | ? |  |  |  |  |  |
+| 68 | 0 | Baritone Saxophone | Unclear | Unclear | Karoryfer | https://github.com/sfzinstruments/karoryfer.bear-sax |  | ? |
 | 69 | 0 | Oboe | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Oboe |  |  |
 | 70 | 0 | English Horn / Cor Anglais | ❌ |  |  |  |  |  |
 | 71 | 0 | Bassoon | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Bassoon |  |  |
