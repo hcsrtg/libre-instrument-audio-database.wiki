@@ -74,8 +74,8 @@ Accepted licenses:
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 41 | 0 | Violin | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin |  | ✅ |
-| 42 | 0 | Viola | ❌ |  |  |  |  |  |
-| 43 | 0 | Cello | TBD |  | University of Iowa Electronic Music Studios |  |  |  |
+| 42 | 0 | Viola | ❌? |  |  |  |  |  |
+| 43 | 0 | Cello | TBD |  | University of Iowa Electronic Music Studios | https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISCello2012.html |  |  |
 | 44 | 0 | Contrabass | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Contrabass |  | ✅ |
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
 | 46 | 0 | Pizzcato Strings | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz  |  | ✅ |
@@ -111,8 +111,8 @@ Accepted licenses:
 ### Reed
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
-| 65 | 0 | Soprano Saxophone | TBD |  | University of Iowa Electronic Music Studios |  |  |  |
-| 66 | 0 | Alto Saxophone | TBD |  | University of Iowa Electronic Music Studios |  |  |  |
+| 65 | 0 | Soprano Saxophone | TBD |  | University of Iowa Electronic Music Studios | https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbSopranoSaxophone2012.html |  |  |
+| 66 | 0 | Alto Saxophone | TBD |  | University of Iowa Electronic Music Studios | https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISEbAltoSaxophone2012.html |  |  |
 | 67 | 0 | Tenor Saxophone | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone |  | ✅ |
 | 68 | 0 | Baritone Saxophone | Unclear | Unclear | Karoryfer | https://github.com/sfzinstruments/karoryfer.bear-sax |  |  |
 | 69 | 0 | Oboe | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Oboe |  | ✅ |
