@@ -4,3 +4,4 @@ This is a test repo of a wiki page to show an instrument audio database.
 
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 1 | 0 | Acoustic Grand Piano | TBD | -------- | ------- | ------- | ------------------- | ---------- |
