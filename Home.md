@@ -36,14 +36,14 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
 | 22 | 0 | Musette Accordion | WIP |  |  |  |  |  |
 | 23 | 0 | Harmonica | TBD |  | Versilian Studios LLC. |  |  |  |
-| 24 | 0 | Bandoneon | TBD | ❌ |  |  |  |  |
+| 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
 ### Guitar
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 25 | 0 | Nylon-String Guitar | TBD |  |  |  |  |  |
 | 26 | 0 | Steel-String Guitar | TBD |  |  |  |  |  |
-| 27 | 0 | Jazz Guitar| TBD | ❌? |  |  |  |  |
+| 27 | 0 | Jazz Guitar| ❌? |  |  |  |  |  |
 | 28 | 0 | Clean Electric Guitar | TBD |  |  |  |  |  |
 | 29 | 0 | Muted Electric Guitar | TBD |  |  |  |  |  |
 | 30 | 0 | Overdriven Guitar | TBD |  |  |  |  |  |
@@ -118,9 +118,9 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 73 | 0 | Piccolo Flute | TBD |  | Versilian Studios LLC. |  |  |  |
 | 74 | 0 | Transverse Flute | TBD |  | Versilian Studios LLC. |  |  |  |
 | 75 | 0 | Recorder | TBD |  | Versilian Studios LLC. |  |  |  |
-| 76 | 0 | Pan Flute | TBD |  |  |  |  |  |
+| 76 | 0 | Pan Flute | WIP |  |  |  |  |  |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
-| 78 | 0 | Shakuhachi | TBD | ❌ |  |  |  |  |
+| 78 | 0 | Shakuhachi | ❌ |  |  |  |  |  |
 | 79 | 0 | Whistle | TBD |  |  |  |  |  |
 | 80 | 0 | Ocarina | TBD |  | Versilian Studios LLC. |  |  |  |
 
@@ -165,11 +165,11 @@ This is a test repo of a wiki page to show an instrument audio database.
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 105 | 0 | Sitar | TBD |  |  |  |  |  |
 | 106 | 0 | Banjo | TBD |  |  |  |  |  |
-| 107 | 0 | Shamisen | TBD | ❌ |  |  |  |  |
-| 108 | 0 | Koto (Large) | TBD | ❌ |  |  |  |  |
+| 107 | 0 | Shamisen | ❌ |  |  |  |  |  |
+| 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
 | 109 | 0 | Kalimba | TBD |  | Versilian Studios LLC. |  |  |  |
 | 110 | 0 | Bagpipe | TBD |  |  |  |  |  |
-| 111 | 0 | Fiddle | TBD | ❌? |  |  |  |  |
+| 111 | 0 | Fiddle | ❌? |  |  |  |  |  |
 | 112 | 0 | Shanai | TBD |  |  |  |  |  |
 
 ### Percussive
