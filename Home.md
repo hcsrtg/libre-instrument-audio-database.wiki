@@ -13,10 +13,10 @@ Accepted licenses:
 ### Piano
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
-| 1 | 0 | Acoustic Grand Piano | TBD |  |  |  |  |  |
+| 1 | 0 | Acoustic Grand Piano | ✅ | Public Domain, CC0 | Alexander Holm, Versilian Studios LLC. |  |  | ✅ |
 | 2 | 0 | Bright Acoustic Piano | TBD |  |  |  |  |  |
 | 3 | 0 | Electric Grand Piano | TBD |  |  |  |  |  |
-| 4 | 0 | Honky-Tonk Piano | TBD |  |  |  |  |  |
+| 4 | 0 | Honky-Tonk Piano | ✅ | CC0 | Piotr Barcz | https://freepats.zenvoid.org/Piano/honky-tonk-piano.html |  | ✅ |
 | 5 | 0 | Rhodes™ Piano | ❌ |  |  |  |  |  |
 | 6 | 0 | Chorused Electric Piano | TBD |  |  |  |  |  |
 | 7 | 0 | Harpsichord | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Harpsichord%2C%20Italian |  | ✅ |
