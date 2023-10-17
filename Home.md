@@ -11,7 +11,7 @@ Accepted licenses:
 # General MIDI 1
 
 ### Piano
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 1 | 0 | Acoustic Grand Piano | TBD |  |  |  |  |  |
 | 2 | 0 | Bright Acoustic Piano | TBD |  |  |  |  |  |
@@ -23,7 +23,7 @@ Accepted licenses:
 | 8 | 0 | Electric Clavichord | ❌ |  |  |  |  |  |
 
 ### Chromatic Percussion
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 9 | 0 | Celesta | TBD |  |  |  |  |  |
 | 10 | 0 | Glockenspiel | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Glockenspiel |  | ✅ |
@@ -35,7 +35,7 @@ Accepted licenses:
 | 16 | 0 | Santur | ❌ |  |  |  |  |  |
 
 ### Organ
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 17 | 0 | Drawbar Organ | TBD |  |  |  |  |  |
 | 18 | 0 | Percussive B3 Organ | TBD |  |  |  |  |  |
@@ -47,7 +47,7 @@ Accepted licenses:
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
 ### Guitar
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 25 | 0 | Nylon-String Guitar | ✅ |  | FreePats | https://freepats.zenvoid.org/Guitar/acoustic-guitar.html |  | ✅ |
 | 26 | 0 | Steel-String Guitar | ✅ |  | Jeff Learman | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/026-Acoustic%20Guitar%20(steel) |  |  |
@@ -59,7 +59,7 @@ Accepted licenses:
 | 32 | 0 | Electric Guitar Harmonics | TBD |  |  |  |  |  |
 
 ### Bass
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 33 | 0 | Acoustic Bass | TBD |  |  |  |  |  |
 | 34 | 0 | Fingered Bass | TBD |  |  |  |  |  |
@@ -71,7 +71,7 @@ Accepted licenses:
 | 40 | 0 | Synth Bass 2 | TBD |  |  |  |  |  |
 
 ### Orchestra Solo
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 41 | 0 | Violin | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin |  | ✅ |
 | 42 | 0 | Viola | ❌ |  |  |  |  |  |
@@ -83,7 +83,7 @@ Accepted licenses:
 | 48 | 0 | Timpani | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Percussion/Timpani |  | ✅ |
 
 ### Orchestra Ensemble
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 49 | 0 | String Ensemble | TBD |  |  |  |  |  |
 | 50 | 0 | Slow String Ensemble | TBD |  |  |  |  |  |
@@ -96,7 +96,7 @@ Accepted licenses:
 
 
 ### Brass
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 57 | 0 | Trumpet | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet |  | ✅ |
 | 58 | 0 | Trombone | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tenor%20Trombone |  | ✅ |
@@ -109,7 +109,7 @@ Accepted licenses:
 
 
 ### Reed
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 65 | 0 | Soprano Saxophone | TBD |  |  |  |  |  |
 | 66 | 0 | Alto Saxophone | TBD |  |  |  |  |  |
@@ -121,7 +121,7 @@ Accepted licenses:
 | 72 | 0 | Clarinet | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Clarinet |  | ✅ |
 
 ### Wind
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 73 | 0 | Piccolo Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Piccolo |  | ✅ |
 | 74 | 0 | Transverse Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Flute |  | ✅ |
@@ -133,7 +133,7 @@ Accepted licenses:
 | 80 | 0 | Ocarina | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical |  | ✅ |
 
 ### Synth Lead
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 81 | 0 | Square Lead | ✅ |  |  |  |  | ✅ |
 | 82 | 0 | Saw Lead | ✅ |  |  |  |  | ✅ |
@@ -145,7 +145,7 @@ Accepted licenses:
 | 88 | 0 | Bass and Lead | ✅ |  |  |  |  | ✅ |
 
 ### Synth Pad
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 89 | 0 | Fantasia Pad | ✅ |  |  |  |  | ✅ |
 | 90 | 0 | Warm Pad | ✅ |  |  |  |  | ✅ |
@@ -157,7 +157,7 @@ Accepted licenses:
 | 96 | 0 | Sweep Pad | ✅ |  |  |  |  | ✅ |
 
 ### Synth Sound FX
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 97 | 0 | Ice Rain | ✅ |  |  |  |  | ✅ |
 | 98 | 0 | Soundtrack | ✅ |  |  |  |  | ✅ |
@@ -169,7 +169,7 @@ Accepted licenses:
 | 104 | 0 | Star Theme | ✅ |  |  |  |  | ✅ |
 
 ### Ethnic
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 105 | 0 | Sitar | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/105-Sitar |  |  |
 | 106 | 0 | Banjo | Ownership |  |  |  |  | ✅ |
@@ -181,7 +181,7 @@ Accepted licenses:
 | 112 | 0 | Shanai | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/112-Shanai |  |  |
 
 ### Percussive
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
 | 114 | 0 | Agogo | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Agogo%20Bells |  | ✅ |
@@ -193,7 +193,7 @@ Accepted licenses:
 | 120 | 0 | Reverse Cymbal | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Clash%20Cymbals%201 |  | ✅ |
 
 ### Sound Effect
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 121 | 0 | Guitar Fret Noise | TBD |  |  |  |  |  |
 | 122 | 0 | Breath Noise | TBD |  |  |  |  |  |
