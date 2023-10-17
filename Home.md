@@ -2,6 +2,26 @@ This is a test repo of a wiki page to show an instrument audio database.
 
 # General MIDI 1
 
+### Piano
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 1 | 0 | Acoustic Grand Piano | TBD | -------- | ------- | ------- | ------------------- | ---------- |
+| 1 | 0 | Acoustic Grand Piano | TBD |  |  |  |  |  |
+| 2 | 0 |  | TBD |  |  |  |  |  |
+| 3 | 0 |  | TBD |  |  |  |  |  |
+| 4 | 0 |  | TBD |  |  |  |  |  |
+| 5 | 0 |  | TBD |  |  |  |  |  |
+| 6 | 0 |  | TBD |  |  |  |  |  |
+| 7 | 0 |  | TBD |  |  |  |  |  |
+| 8 | 0 |  | TBD |  |  |  |  |  |
+
+### Chromatic Percussion
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 9 | 0 |  | TBD |  |  |  |  |  |
+| 10 | 0 |  | TBD |  |  |  |  |  |
+| 11 | 0 |  | TBD |  |  |  |  |  |
+| 12 | 0 |  | TBD |  |  |  |  |  |
+| 13 | 0 |  | TBD |  |  |  |  |  |
+| 14 | 0 |  | TBD |  |  |  |  |  |
+| 15 | 0 |  | TBD |  |  |  |  |  |
+| 16 | 0 |  | TBD |  |  |  |  |  |
