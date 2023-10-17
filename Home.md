@@ -49,4 +49,27 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 30 | 0 |  | TBD |  |  |  |  |  |
 | 31 | 0 |  | TBD |  |  |  |  |  |
 | 32 | 0 |  | TBD |  |  |  |  |  |
+
+### Bass
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 33 | 0 |  | TBD |  |  |  |  |  |
+| 34 | 0 |  | TBD |  |  |  |  |  |
+| 35 | 0 |  | TBD |  |  |  |  |  |
+| 36 | 0 |  | TBD |  |  |  |  |  |
+| 37 | 0 |  | TBD |  |  |  |  |  |
+| 38 | 0 |  | TBD |  |  |  |  |  |
+| 39 | 0 |  | TBD |  |  |  |  |  |
+| 40 | 0 |  | TBD |  |  |  |  |  |
+
+### Orchestra Solo
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 41 | 0 |  | TBD |  |  |  |  |  |
+| 42 | 0 |  | TBD |  |  |  |  |  |
+| 43 | 0 |  | TBD |  |  |  |  |  |
+| 44 | 0 |  | TBD |  |  |  |  |  |
+| 45 | 0 |  | TBD |  |  |  |  |  |
+| 46 | 0 |  | TBD |  |  |  |  |  |
+| 47 | 0 |  | TBD |  |  |  |  |  |
+| 48 | 0 |  | TBD |  |  |  |  |  |
