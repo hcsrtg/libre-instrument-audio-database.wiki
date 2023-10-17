@@ -176,7 +176,7 @@ Accepted licenses:
 | 107 | 0 | Shamisen | DIY | CC0 |  |  |  |  |
 | 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
 | 109 | 0 | Kalimba | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Plucked%20Idiophones |  | ✅ |
-| 110 | 0 | Bagpipe | ~✅ | CC0 | Gilles Sadowski | https://freepats.zenvoid.org/Ethnic/bagpipe.html |  | ✅ |
+| 110 | 0 | Bagpipe | ~✅ | CC0 | Gilles Sadowski | https://freepats.zenvoid.org/Ethnic/bagpipe.html | Mono. | ✅ |
 | 111 | 0 | Fiddle | ? |  |  |  |  |  |
 | 112 | 0 | Shanai | TBD | "CC" | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/112-Shanai |  |  |
 
