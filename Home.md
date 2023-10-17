@@ -42,7 +42,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 25 | 0 | Nylon-String Guitar | ✅ |  | FreePats | https://freepats.zenvoid.org/Guitar/acoustic-guitar.html |  |  |
-| 26 | 0 | Steel-String Guitar | TBD |  |  |  |  |  |
+| 26 | 0 | Steel-String Guitar | ✅ |  | Jeff Learman | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/026-Acoustic%20Guitar%20(steel) |  | ? |
 | 27 | 0 | Jazz Guitar| ❌? |  |  |  |  |  |
 | 28 | 0 | Clean Electric Guitar | ✅ |  | FreePats | https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html |  |  |
 | 29 | 0 | Muted Electric Guitar | TBD |  |  |  |  |  |
@@ -163,14 +163,14 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Ethnic
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 105 | 0 | Sitar | TBD |  |  |  |  |  |
+| 105 | 0 | Sitar | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/105-Sitar |  | ? |
 | 106 | 0 | Banjo | TBD |  |  |  |  |  |
 | 107 | 0 | Shamisen | DIY |  |  |  |  |  |
 | 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
 | 109 | 0 | Kalimba | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Plucked%20Idiophones |  |  |
 | 110 | 0 | Bagpipe | ~✅ |  | Gilles Sadowski | https://freepats.zenvoid.org/Ethnic/bagpipe.html |  |  |
 | 111 | 0 | Fiddle | ❌? |  |  |  |  |  |
-| 112 | 0 | Shanai | TBD |  |  |  |  |  |
+| 112 | 0 | Shanai | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/112-Shanai |  | ? |
 
 ### Percussive
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
