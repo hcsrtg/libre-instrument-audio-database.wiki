@@ -17,7 +17,7 @@ Accepted licenses:
 | 2 | 0 | Bright Acoustic Piano | TBD |  |  |  |  |  |
 | 3 | 0 | Electric Grand Piano | TBD |  |  |  |  |  |
 | 4 | 0 | Honky-Tonk Piano | TBD |  |  |  |  |  |
-| 5 | 0 | Rhodes Piano | ❌ |  |  |  |  |  |
+| 5 | 0 | Rhodes™ Piano | ❌ |  |  |  |  |  |
 | 6 | 0 | Chorused Electric Piano | TBD |  |  |  |  |  |
 | 7 | 0 | Harpsichord | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Harpsichord%2C%20Italian |  | ✅ |
 | 8 | 0 | Electric Clavichord | ❌ |  |  |  |  |  |
@@ -42,7 +42,7 @@ Accepted licenses:
 | 19 | 0 | Rock Organ | TBD |  |  |  |  |  |
 | 20 | 0 | Church Organ | TBD |  |  |  |  |  |
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
-| 22 | 0 | Musette Accordion | WIP | CC0 | Stardream Audio |  |  | ✅ |
+| 22 | 0 | Musette Accordion | WIP | CC0 | Stardream™Audio |  |  | ✅ |
 | 23 | 0 | Harmonica | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64 |  | ✅ |
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
@@ -67,8 +67,8 @@ Accepted licenses:
 | 36 | 0 | Fretless Bass | TBD |  |  |  |  |  |
 | 37 | 0 | Slap Bass 1 | TBD |  |  |  |  |  |
 | 38 | 0 | Slap Bass 2 | TBD |  |  |  |  |  |
-| 39 | 0 | Synth Bass 1 | TBD |  |  |  |  |  |
-| 40 | 0 | Synth Bass 2 | TBD |  |  |  |  |  |
+| 39 | 0 | Synth Bass 1 | ✅ |  |  |  |  | ✅ |
+| 40 | 0 | Synth Bass 2 | ✅ |  |  |  |  | ✅ |
 
 ### Orchestra Solo
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
@@ -87,8 +87,8 @@ Accepted licenses:
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 49 | 0 | String Ensemble | TBD |  |  |  |  |  |
 | 50 | 0 | Slow String Ensemble | TBD |  |  |  |  |  |
-| 51 | 0 | Synth Strings 1 | TBD |  |  |  |  |  |
-| 52 | 0 | Synth Strings 2 | TBD |  |  |  |  |  |
+| 51 | 0 | Synth Strings 1 | ✅ |  |  |  |  | ✅ |
+| 52 | 0 | Synth Strings 2 | ✅ |  |  |  |  | ✅ |
 | 53 | 0 | Choir Aahs | TBD |  |  |  |  |  |
 | 54 | 0 | Voice Oohs | TBD |  |  |  |  |  |
 | 55 | 0 | Synth Voice | ✅ | CC0 | Stardream™Audio |  |  | ✅ |
@@ -139,7 +139,7 @@ Accepted licenses:
 | 82 | 0 | Saw Lead | ✅ |  |  |  |  | ✅ |
 | 83 | 0 | Synth Calliope | ✅ |  |  |  |  | ✅ |
 | 84 | 0 | Chiffer Lead | ✅ |  |  |  |  | ✅ |
-| 85 | 0 | Charang | ✅ |  |  |  |  |✅  |
+| 85 | 0 | Charang | ✅ |  |  |  |  | ✅ |
 | 86 | 0 | Solo Synth Vox | ✅ |  |  |  |  | ✅ |
 | 87 | 0 | 5th Saw Wave | ✅ |  |  |  |  | ✅ |
 | 88 | 0 | Bass and Lead | ✅ |  |  |  |  | ✅ |
