@@ -65,63 +65,64 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Orchestra Solo
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 41 | 0 |  | TBD |  |  |  |  |  |
-| 42 | 0 |  | TBD |  |  |  |  |  |
-| 43 | 0 |  | TBD |  |  |  |  |  |
-| 44 | 0 |  | TBD |  |  |  |  |  |
-| 45 | 0 |  | TBD |  |  |  |  |  |
-| 46 | 0 |  | TBD |  |  |  |  |  |
-| 47 | 0 |  | TBD |  |  |  |  |  |
-| 48 | 0 |  | TBD |  |  |  |  |  |
+| 41 | 0 | Violin | TBD |  |  |  |  |  |
+| 42 | 0 | Viola | TBD |  |  |  |  |  |
+| 43 | 0 | Cello | TBD |  |  |  |  |  |
+| 44 | 0 | Contrabass | TBD |  |  |  |  |  |
+| 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
+| 46 | 0 | Pizzcato Strings | TBD |  |  |  |  |  |
+| 47 | 0 | Harp | TBD |  |  |  |  |  |
+| 48 | 0 | Timpani | TBD |  |  |  |  |  |
 
 ### Orchestra Ensemble
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 48 | 0 |  | TBD |  |  |  |  |  |
-| 49 | 0 |  | TBD |  |  |  |  |  |
-| 50 | 0 |  | TBD |  |  |  |  |  |
-| 51 | 0 |  | TBD |  |  |  |  |  |
-| 52 | 0 |  | TBD |  |  |  |  |  |
-| 53 | 0 |  | TBD |  |  |  |  |  |
-| 54 | 0 |  | TBD |  |  |  |  |  |
-| 55 | 0 |  | TBD |  |  |  |  |  |
-| 56 | 0 |  | TBD |  |  |  |  |  |
+| 49 | 0 | String Ensemble | TBD |  |  |  |  |  |
+| 50 | 0 | Slow String Ensemble | TBD |  |  |  |  |  |
+| 51 | 0 | Synth Strings 1 | TBD |  |  |  |  |  |
+| 52 | 0 | Synth Strings 2 | TBD |  |  |  |  |  |
+| 53 | 0 | Choir Aahs | TBD |  |  |  |  |  |
+| 54 | 0 | Voice Oohs | TBD |  |  |  |  |  |
+| 55 | 0 | Synth Voice | TBD |  |  |  |  |  |
+| 56 | 0 | Orchestra Hit | TBD |  |  |  |  |  |
+
 
 ### Brass
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 57 | 0 |  | TBD |  |  |  |  |  |
-| 58 | 0 |  | TBD |  |  |  |  |  |
-| 59 | 0 |  | TBD |  |  |  |  |  |
-| 60 | 0 |  | TBD |  |  |  |  |  |
-| 61 | 0 |  | TBD |  |  |  |  |  |
-| 62 | 0 |  | TBD |  |  |  |  |  |
-| 63 | 0 |  | TBD |  |  |  |  |  |
-| 64 | 0 |  | TBD |  |  |  |  |  |
+| 57 | 0 | Trumpet | TBD |  |  |  |  |  |
+| 58 | 0 | Trombone | TBD |  |  |  |  |  |
+| 59 | 0 | Tuba | TBD |  |  |  |  |  |
+| 60 | 0 | Muted Trumpet | TBD |  |  |  |  |  |
+| 61 | 0 | French Horn | TBD |  |  |  |  |  |
+| 62 | 0 | Brass Section 1 | TBD |  |  |  |  |  |
+| 63 | 0 | Synth Brass 1 | TBD |  |  |  |  |  |
+| 64 | 0 | Synth Brass 2 | TBD |  |  |  |  |  |
+
 
 ### Reed
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 65 | 0 |  | TBD |  |  |  |  |  |
-| 66 | 0 |  | TBD |  |  |  |  |  |
-| 67 | 0 |  | TBD |  |  |  |  |  |
-| 68 | 0 |  | TBD |  |  |  |  |  |
-| 69 | 0 |  | TBD |  |  |  |  |  |
-| 70 | 0 |  | TBD |  |  |  |  |  |
-| 71 | 0 |  | TBD |  |  |  |  |  |
-| 72 | 0 |  | TBD |  |  |  |  |  |
+| 65 | 0 | Soprano Saxophone | TBD |  |  |  |  |  |
+| 66 | 0 | Alto Saxophone | TBD |  |  |  |  |  |
+| 67 | 0 | Tenor Saxophone | TBD |  |  |  |  |  |
+| 68 | 0 | Baritone Saxophone | TBD |  |  |  |  |  |
+| 69 | 0 | Oboe | TBD |  |  |  |  |  |
+| 70 | 0 | English Horn / Cor Anglais | TBD |  |  |  |  |  |
+| 71 | 0 | Bassoon | TBD |  |  |  |  |  |
+| 72 | 0 | Clarinet | TBD |  |  |  |  |  |
 
 ### Wind
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 73 | 0 |  | TBD |  |  |  |  |  |
-| 74 | 0 |  | TBD |  |  |  |  |  |
-| 75 | 0 |  | TBD |  |  |  |  |  |
-| 76 | 0 |  | TBD |  |  |  |  |  |
-| 77 | 0 |  | TBD |  |  |  |  |  |
-| 78 | 0 |  | TBD |  |  |  |  |  |
-| 79 | 0 |  | TBD |  |  |  |  |  |
-| 80 | 0 |  | TBD |  |  |  |  |  |
+| 73 | 0 | Piccolo Flute | TBD |  |  |  |  |  |
+| 74 | 0 | Transverse Flute | TBD |  |  |  |  |  |
+| 75 | 0 | Recorder | TBD |  |  |  |  |  |
+| 76 | 0 | Pan Flute | TBD |  |  |  |  |  |
+| 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
+| 78 | 0 | Shakuhachi | TBD |  |  |  |  |  |
+| 79 | 0 | Whistle | TBD |  |  |  |  |  |
+| 80 | 0 | Ocarina | TBD |  |  |  |  |  |
 
 ### Synth Lead
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
