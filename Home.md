@@ -18,12 +18,12 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 9 | 0 | Celesta | TBD |  |  |  |  |  |
-| 10 | 0 | Glockenspiel | TBD |  | Versilian Studios LLC. |  |  |  |
+| 10 | 0 | Glockenspiel | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Glockenspiel |  |  |
 | 11 | 0 | Music Box | TBD |  |  |  |  |  |
-| 12 | 0 | Vibraphone | TBD |  |  |  |  |  |
-| 13 | 0 | Marimba | TBD |  | Versilian Studios LLC. |  |  |  |
-| 14 | 0 | Xylophone | TBD |  | Versilian Studios LLC. |  |  |  |
-| 15 | 0 | Tubular Bell | TBD |  | Versilian Studios LLC. |  |  |  |
+| 12 | 0 | Vibraphone | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Vibraphone |  |  |
+| 13 | 0 | Marimba | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Marimba |  |  |
+| 14 | 0 | Xylophone | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Xylophone |  |  |
+| 15 | 0 | Tubular Bells | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%201 |  |  |
 | 16 | 0 | Santur | ❌ |  |  |  |  |  |
 
 ### Organ
@@ -72,7 +72,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
 | 46 | 0 | Pizzcato Strings | TBD |  |  |  |  |  |
 | 47 | 0 | Harp | TBD |  | Versilian Studios LLC. |  |  |  |
-| 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. |  |  |  |
+| 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Membranophones/Struck%20Membranophones/Timpani%201 |  |  |
 
 ### Orchestra Ensemble
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
