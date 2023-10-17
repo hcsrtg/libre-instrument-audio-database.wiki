@@ -11,19 +11,19 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 4 | 0 | Honky-Tonk Piano | TBD |  |  |  |  |  |
 | 5 | 0 | Rhodes Piano | TBD |  |  |  |  |  |
 | 6 | 0 | Chorused Electric Piano | TBD |  |  |  |  |  |
-| 7 | 0 | Harpsichord | TBD |  |  |  |  |  |
+| 7 | 0 | Harpsichord | TBD |  | Versilian Studios LLC. |  |  |  |
 | 8 | 0 | Electric Clavichord | TBD |  |  |  |  |  |
 
 ### Chromatic Percussion
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 9 | 0 | Celesta | TBD |  |  |  |  |  |
-| 10 | 0 | Glockenspiel | TBD |  |  |  |  |  |
+| 10 | 0 | Glockenspiel | TBD |  | Versilian Studios LLC. |  |  |  |
 | 11 | 0 | Music Box | TBD |  |  |  |  |  |
 | 12 | 0 | Vibraphone | TBD |  |  |  |  |  |
-| 13 | 0 | Marimba | TBD |  |  |  |  |  |
-| 14 | 0 | Xylophone | TBD |  |  |  |  |  |
-| 15 | 0 | Tubular Bell | TBD |  |  |  |  |  |
+| 13 | 0 | Marimba | TBD |  | Versilian Studios LLC. |  |  |  |
+| 14 | 0 | Xylophone | TBD |  | Versilian Studios LLC. |  |  |  |
+| 15 | 0 | Tubular Bell | TBD |  | Versilian Studios LLC. |  |  |  |
 | 16 | 0 | Santur | TBD |  |  |  |  |  |
 
 ### Organ
@@ -35,7 +35,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 20 | 0 | Church Organ | TBD |  |  |  |  |  |
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
 | 22 | 0 | Musette Accordion | TBD |  |  |  |  |  |
-| 23 | 0 | Harmonica | TBD |  |  |  |  |  |
+| 23 | 0 | Harmonica | TBD |  | Versilian Studios LLC. |  |  |  |
 | 24 | 0 | Bandoneon | TBD |  |  |  |  |  |
 
 ### Guitar
@@ -65,14 +65,14 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Orchestra Solo
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 41 | 0 | Violin | TBD |  |  |  |  |  |
+| 41 | 0 | Violin | TBD |  | Versilian Studios LLC. |  |  |  |
 | 42 | 0 | Viola | TBD |  |  |  |  |  |
 | 43 | 0 | Cello | TBD |  |  |  |  |  |
-| 44 | 0 | Contrabass | TBD |  |  |  |  |  |
+| 44 | 0 | Contrabass | TBD |  | Versilian Studios LLC. |  |  |  |
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
 | 46 | 0 | Pizzcato Strings | TBD |  |  |  |  |  |
-| 47 | 0 | Harp | TBD |  |  |  |  |  |
-| 48 | 0 | Timpani | TBD |  |  |  |  |  |
+| 47 | 0 | Harp | TBD |  | Versilian Studios LLC. |  |  |  |
+| 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. |  |  |  |
 
 ### Orchestra Ensemble
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
@@ -90,9 +90,9 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Brass
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 57 | 0 | Trumpet | TBD |  |  |  |  |  |
-| 58 | 0 | Trombone | TBD |  |  |  |  |  |
-| 59 | 0 | Tuba | TBD |  |  |  |  |  |
+| 57 | 0 | Trumpet | TBD |  | Versilian Studios LLC. |  |  |  |
+| 58 | 0 | Trombone | TBD |  | Versilian Studios LLC. |  |  |  |
+| 59 | 0 | Tuba | TBD |  | Versilian Studios LLC. |  |  |  |
 | 60 | 0 | Muted Trumpet | TBD |  |  |  |  |  |
 | 61 | 0 | French Horn | TBD |  |  |  |  |  |
 | 62 | 0 | Brass Section 1 | TBD |  |  |  |  |  |
@@ -105,24 +105,24 @@ This is a test repo of a wiki page to show an instrument audio database.
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 65 | 0 | Soprano Saxophone | TBD |  |  |  |  |  |
 | 66 | 0 | Alto Saxophone | TBD |  |  |  |  |  |
-| 67 | 0 | Tenor Saxophone | TBD |  |  |  |  |  |
+| 67 | 0 | Tenor Saxophone | TBD |  | Versilian Studios LLC. |  |  |  |
 | 68 | 0 | Baritone Saxophone | TBD |  |  |  |  |  |
-| 69 | 0 | Oboe | TBD |  |  |  |  |  |
+| 69 | 0 | Oboe | TBD |  | Versilian Studios LLC. |  |  |  |
 | 70 | 0 | English Horn / Cor Anglais | TBD |  |  |  |  |  |
-| 71 | 0 | Bassoon | TBD |  |  |  |  |  |
-| 72 | 0 | Clarinet | TBD |  |  |  |  |  |
+| 71 | 0 | Bassoon | TBD |  | Versilian Studios LLC. |  |  |  |
+| 72 | 0 | Clarinet | TBD |  | Versilian Studios LLC. |  |  |  |
 
 ### Wind
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 73 | 0 | Piccolo Flute | TBD |  |  |  |  |  |
-| 74 | 0 | Transverse Flute | TBD |  |  |  |  |  |
-| 75 | 0 | Recorder | TBD |  |  |  |  |  |
+| 73 | 0 | Piccolo Flute | TBD |  | Versilian Studios LLC. |  |  |  |
+| 74 | 0 | Transverse Flute | TBD |  | Versilian Studios LLC. |  |  |  |
+| 75 | 0 | Recorder | TBD |  | Versilian Studios LLC. |  |  |  |
 | 76 | 0 | Pan Flute | TBD |  |  |  |  |  |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
 | 78 | 0 | Shakuhachi | TBD |  |  |  |  |  |
 | 79 | 0 | Whistle | TBD |  |  |  |  |  |
-| 80 | 0 | Ocarina | TBD |  |  |  |  |  |
+| 80 | 0 | Ocarina | TBD |  | Versilian Studios LLC. |  |  |  |
 
 ### Synth Lead
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
@@ -167,7 +167,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 106 | 0 | Banjo | TBD |  |  |  |  |  |
 | 107 | 0 | Shamisen | TBD |  |  |  |  |  |
 | 108 | 0 | Koto (Large) | TBD |  |  |  |  |  |
-| 109 | 0 | Kalimba | TBD |  |  |  |  |  |
+| 109 | 0 | Kalimba | TBD |  | Versilian Studios LLC. |  |  |  |
 | 110 | 0 | Bagpipe | TBD |  |  |  |  |  |
 | 111 | 0 | Fiddle | TBD |  |  |  |  |  |
 | 112 | 0 | Shanai | TBD |  |  |  |  |  |
@@ -176,7 +176,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
-| 114 | 0 | Agogo | TBD |  |  |  |  |  |
+| 114 | 0 | Agogo | TBD |  | Versilian Studios LLC. |  |  |  |
 | 115 | 0 | Steel Drums | TBD |  |  |  |  |  |
 | 116 | 0 | Wood Block | TBD |  |  |  |  |  |
 | 117 | 0 | Odaiko | TBD |  |  |  |  |  |
