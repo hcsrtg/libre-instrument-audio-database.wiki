@@ -120,7 +120,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 75 | 0 | Recorder | TBD |  | Versilian Studios LLC. |  |  |  |
 | 76 | 0 | Pan Flute | WIP |  |  |  |  |  |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
-| 78 | 0 | Shakuhachi | ❌ |  |  |  |  |  |
+| 78 | 0 | Shakuhachi | DIY |  |  |  |  |  |
 | 79 | 0 | Whistle | TBD |  |  |  |  |  |
 | 80 | 0 | Ocarina | TBD |  | Versilian Studios LLC. |  |  |  |
 
@@ -165,7 +165,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 105 | 0 | Sitar | TBD |  |  |  |  |  |
 | 106 | 0 | Banjo | TBD |  |  |  |  |  |
-| 107 | 0 | Shamisen | ❌ |  |  |  |  |  |
+| 107 | 0 | Shamisen | DIY |  |  |  |  |  |
 | 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
 | 109 | 0 | Kalimba | TBD |  | Versilian Studios LLC. |  |  |  |
 | 110 | 0 | Bagpipe | TBD |  |  |  |  |  |
