@@ -6,61 +6,61 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 1 | 0 | Acoustic Grand Piano | TBD |  |  |  |  |  |
-| 2 | 0 |  | TBD |  |  |  |  |  |
-| 3 | 0 |  | TBD |  |  |  |  |  |
-| 4 | 0 |  | TBD |  |  |  |  |  |
-| 5 | 0 |  | TBD |  |  |  |  |  |
-| 6 | 0 |  | TBD |  |  |  |  |  |
-| 7 | 0 |  | TBD |  |  |  |  |  |
-| 8 | 0 |  | TBD |  |  |  |  |  |
+| 2 | 0 | Bright Acoustic Piano | TBD |  |  |  |  |  |
+| 3 | 0 | Electric Grand Piano | TBD |  |  |  |  |  |
+| 4 | 0 | Honky-Tonk Piano | TBD |  |  |  |  |  |
+| 5 | 0 | Rhodes Piano | TBD |  |  |  |  |  |
+| 6 | 0 | Chorused Electric Piano | TBD |  |  |  |  |  |
+| 7 | 0 | Harpsichord | TBD |  |  |  |  |  |
+| 8 | 0 | Electric Clavichord | TBD |  |  |  |  |  |
 
 ### Chromatic Percussion
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 9 | 0 |  | TBD |  |  |  |  |  |
-| 10 | 0 |  | TBD |  |  |  |  |  |
-| 11 | 0 |  | TBD |  |  |  |  |  |
-| 12 | 0 |  | TBD |  |  |  |  |  |
-| 13 | 0 |  | TBD |  |  |  |  |  |
-| 14 | 0 |  | TBD |  |  |  |  |  |
-| 15 | 0 |  | TBD |  |  |  |  |  |
-| 16 | 0 |  | TBD |  |  |  |  |  |
+| 9 | 0 | Celesta | TBD |  |  |  |  |  |
+| 10 | 0 | Glockenspiel | TBD |  |  |  |  |  |
+| 11 | 0 | Music Box | TBD |  |  |  |  |  |
+| 12 | 0 | Vibraphone | TBD |  |  |  |  |  |
+| 13 | 0 | Marimba | TBD |  |  |  |  |  |
+| 14 | 0 | Xylophone | TBD |  |  |  |  |  |
+| 15 | 0 | Tubular Bell | TBD |  |  |  |  |  |
+| 16 | 0 | Santur | TBD |  |  |  |  |  |
 
 ### Organ
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 17 | 0 |  | TBD |  |  |  |  |  |
-| 18 | 0 |  | TBD |  |  |  |  |  |
-| 19 | 0 |  | TBD |  |  |  |  |  |
-| 20 | 0 |  | TBD |  |  |  |  |  |
-| 21 | 0 |  | TBD |  |  |  |  |  |
-| 22 | 0 |  | TBD |  |  |  |  |  |
-| 23 | 0 |  | TBD |  |  |  |  |  |
-| 24 | 0 |  | TBD |  |  |  |  |  |
+| 17 | 0 | Drawbar Organ | TBD |  |  |  |  |  |
+| 18 | 0 | Percussive B3 Organ | TBD |  |  |  |  |  |
+| 19 | 0 | Rock Organ | TBD |  |  |  |  |  |
+| 20 | 0 | Church Organ | TBD |  |  |  |  |  |
+| 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
+| 22 | 0 | Musette Accordion | TBD |  |  |  |  |  |
+| 23 | 0 | Harmonica | TBD |  |  |  |  |  |
+| 24 | 0 | Bondoneon | TBD |  |  |  |  |  |
 
 ### Guitar
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 25 | 0 |  | TBD |  |  |  |  |  |
-| 26 | 0 |  | TBD |  |  |  |  |  |
-| 27 | 0 |  | TBD |  |  |  |  |  |
-| 28 | 0 |  | TBD |  |  |  |  |  |
-| 29 | 0 |  | TBD |  |  |  |  |  |
-| 30 | 0 |  | TBD |  |  |  |  |  |
-| 31 | 0 |  | TBD |  |  |  |  |  |
-| 32 | 0 |  | TBD |  |  |  |  |  |
+| 25 | 0 | Nylon-String Guitar | TBD |  |  |  |  |  |
+| 26 | 0 | Steel-String Guitar | TBD |  |  |  |  |  |
+| 27 | 0 | Jazz Guitar| TBD |  |  |  |  |  |
+| 28 | 0 | Clean Electric Guitar | TBD |  |  |  |  |  |
+| 29 | 0 | Muted Electric Guitar | TBD |  |  |  |  |  |
+| 30 | 0 | Overdriven Guitar | TBD |  |  |  |  |  |
+| 31 | 0 | Distortion Guitar | TBD |  |  |  |  |  |
+| 32 | 0 | Electric Guitar Harmonics | TBD |  |  |  |  |  |
 
 ### Bass
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 33 | 0 |  | TBD |  |  |  |  |  |
-| 34 | 0 |  | TBD |  |  |  |  |  |
-| 35 | 0 |  | TBD |  |  |  |  |  |
-| 36 | 0 |  | TBD |  |  |  |  |  |
-| 37 | 0 |  | TBD |  |  |  |  |  |
-| 38 | 0 |  | TBD |  |  |  |  |  |
-| 39 | 0 |  | TBD |  |  |  |  |  |
-| 40 | 0 |  | TBD |  |  |  |  |  |
+| 33 | 0 | Acoustic Bass | TBD |  |  |  |  |  |
+| 34 | 0 | Fingered Bass | TBD |  |  |  |  |  |
+| 35 | 0 | Picked Bass | TBD |  |  |  |  |  |
+| 36 | 0 | Fretless Bass | TBD |  |  |  |  |  |
+| 37 | 0 | Slap Bass 1 | TBD |  |  |  |  |  |
+| 38 | 0 | Slap Bass 2 | TBD |  |  |  |  |  |
+| 39 | 0 | Synth Bass 1 | TBD |  |  |  |  |  |
+| 40 | 0 | Synth Bass 2 | TBD |  |  |  |  |  |
 
 ### Orchestra Solo
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
