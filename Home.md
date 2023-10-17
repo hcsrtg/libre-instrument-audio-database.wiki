@@ -185,7 +185,7 @@ Accepted licenses:
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
 | 114 | 0 | Agogo | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Agogo%20Bells |  | ✅ |
-| 115 | ✅ | Steel Drums | TBD | Public Domain, CC0 | M. Kastendieck, Jeff Learman   | https://github.com/sfzinstruments/Kastendieck.SteelDrum https://github.com/sfzinstruments/jlearman.SteelDrum |  |  |
+| 115 | 0 | Steel Drums | ✅ | Public Domain, CC0 | M. Kastendieck, Jeff Learman   | https://github.com/sfzinstruments/Kastendieck.SteelDrum https://github.com/sfzinstruments/jlearman.SteelDrum |  |  |
 | 116 | 0 | Wood Block | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Woodblock |  | ✅ |
 | 117 | 0 | Odaiko | ❌ |  |  |  |  |  |
 | 118 | 0 | Melodic Tom 1 | TBD |  |  |  |  |  |
