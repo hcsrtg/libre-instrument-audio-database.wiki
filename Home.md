@@ -3,8 +3,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 # General MIDI 1
 
 ### Piano
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 1 | 0 | Acoustic Grand Piano | TBD |  |  |  |  |  |
 | 2 | 0 | Bright Acoustic Piano | TBD |  |  |  |  |  |
 | 3 | 0 | Electric Grand Piano | TBD |  |  |  |  |  |
@@ -15,8 +15,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 8 | 0 | Electric Clavichord | ❌ |  |  |  |  |  |
 
 ### Chromatic Percussion
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 9 | 0 | Celesta | TBD |  |  |  |  |  |
 | 10 | 0 | Glockenspiel | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Glockenspiel |  |  |
 | 11 | 0 | Music Box | TBD |  |  |  |  |  |
@@ -27,8 +27,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 16 | 0 | Santur | ❌ |  |  |  |  |  |
 
 ### Organ
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 17 | 0 | Drawbar Organ | TBD |  |  |  |  |  |
 | 18 | 0 | Percussive B3 Organ | TBD |  |  |  |  |  |
 | 19 | 0 | Rock Organ | TBD |  |  |  |  |  |
@@ -39,8 +39,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
 ### Guitar
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 25 | 0 | Nylon-String Guitar | ✅ |  | FreePats | https://freepats.zenvoid.org/Guitar/acoustic-guitar.html |  |  |
 | 26 | 0 | Steel-String Guitar | ✅ |  | Jeff Learman | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/026-Acoustic%20Guitar%20(steel) |  | ? |
 | 27 | 0 | Jazz Guitar| ❌? |  |  |  |  |  |
@@ -51,8 +51,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 32 | 0 | Electric Guitar Harmonics | TBD |  |  |  |  |  |
 
 ### Bass
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 33 | 0 | Acoustic Bass | TBD |  |  |  |  |  |
 | 34 | 0 | Fingered Bass | TBD |  |  |  |  |  |
 | 35 | 0 | Picked Bass | TBD |  |  |  |  |  |
@@ -63,8 +63,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 40 | 0 | Synth Bass 2 | TBD |  |  |  |  |  |
 
 ### Orchestra Solo
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 41 | 0 | Violin | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin |  |  |
 | 42 | 0 | Viola | ❌ |  |  |  |  |  |
 | 43 | 0 | Cello | TBD |  |  |  |  |  |
@@ -75,8 +75,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 48 | 0 | Timpani | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Percussion/Timpani |  |  |
 
 ### Orchestra Ensemble
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 49 | 0 | String Ensemble | TBD |  |  |  |  |  |
 | 50 | 0 | Slow String Ensemble | TBD |  |  |  |  |  |
 | 51 | 0 | Synth Strings 1 | TBD |  |  |  |  |  |
@@ -88,8 +88,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 
 
 ### Brass
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 57 | 0 | Trumpet | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet |  |  |
 | 58 | 0 | Trombone | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tenor%20Trombone |  |  |
 | 59 | 0 | Tuba | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tuba |  |  |
@@ -101,8 +101,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 
 
 ### Reed
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 65 | 0 | Soprano Saxophone | TBD |  |  |  |  |  |
 | 66 | 0 | Alto Saxophone | TBD |  |  |  |  |  |
 | 67 | 0 | Tenor Saxophone | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone |  |  |
@@ -113,8 +113,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 72 | 0 | Clarinet | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Clarinet |  |  |
 
 ### Wind
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 73 | 0 | Piccolo Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Piccolo |  |  |
 | 74 | 0 | Transverse Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Flute |  |  |
 | 75 | 0 | Recorder | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Soprano%20Recorder |  |  |
@@ -125,8 +125,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 80 | 0 | Ocarina | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical |  |  |
 
 ### Synth Lead
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 81 | 0 | Square Lead | ✅ |  |  |  |  |  |
 | 82 | 0 | Saw Lead | ✅ |  |  |  |  |  |
 | 83 | 0 | Synth Calliope | ✅ |  |  |  |  |  |
@@ -137,8 +137,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 88 | 0 | Bass and Lead | ✅ |  |  |  |  |  |
 
 ### Synth Pad
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 89 | 0 | Fantasia Pad | ✅ |  |  |  |  |  |
 | 90 | 0 | Warm Pad | ✅ |  |  |  |  |  |
 | 91 | 0 | Polysynth Pad | ✅ |  |  |  |  |  |
@@ -149,8 +149,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 96 | 0 | Sweep Pad | ✅ |  |  |  |  |  |
 
 ### Synth Sound FX
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 97 | 0 | Ice Rain | ✅ |  |  |  |  |  |
 | 98 | 0 | Soundtrack | ✅ |  |  |  |  |  |
 | 99 | 0 | Crystal | ✅ |  |  |  |  |  |
@@ -161,8 +161,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 104 | 0 | Star Theme | ✅ |  |  |  |  |  |
 
 ### Ethnic
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 105 | 0 | Sitar | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/105-Sitar |  | ? |
 | 106 | 0 | Banjo | Ownership |  |  |  |  |  |
 | 107 | 0 | Shamisen | DIY |  |  |  |  |  |
@@ -173,8 +173,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 112 | 0 | Shanai | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/112-Shanai |  | ? |
 
 ### Percussive
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
 | 114 | 0 | Agogo | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Agogo%20Bells |  |  |
 | 115 | 0 | Steel Drums | TBD |  |  |  |  |  |
@@ -185,8 +185,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 120 | 0 | Reverse Cymbal | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Clash%20Cymbals%201 |  |  |
 
 ### Sound Effect
-| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
-| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Descprition  | Verified?  |
+| ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 121 | 0 | Guitar Fret Noise | TBD |  |  |  |  |  |
 | 122 | 0 | Breath Noise | TBD |  |  |  |  |  |
 | 123 | 0 | Seashore | TBD |  |  |  |  |  |
