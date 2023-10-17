@@ -89,8 +89,8 @@ Accepted licenses:
 | 50 | 0 | Slow String Ensemble | TBD |  |  |  |  |  |
 | 51 | 0 | Synth Strings 1 | ✅ |  |  |  |  | ✅ |
 | 52 | 0 | Synth Strings 2 | ✅ |  |  |  |  | ✅ |
-| 53 | 0 | Choir Aahs | TBD |  |  |  |  |  |
-| 54 | 0 | Voice Oohs | TBD |  |  |  |  |  |
+| 53 | 0 | Choir Aahs | ✅ | CC0 | Stardream™ Audio |  |  | ✅ |
+| 54 | 0 | Voice Oohs | ✅ | CC0 | Stardream™ Audio |  |  | ✅ |
 | 55 | 0 | Synth Voice | ✅ | CC0 | Stardream™ Audio | https://musical-artifacts.com/artifacts/1843 |  | ✅ |
 | 56 | 0 | Orchestra Hit | TBD |  |  |  |  |  |
 
