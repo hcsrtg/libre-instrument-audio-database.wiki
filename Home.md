@@ -34,7 +34,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 19 | 0 | Rock Organ | TBD |  |  |  |  |  |
 | 20 | 0 | Church Organ | TBD |  |  |  |  |  |
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
-| 22 | 0 | Musette Accordion | WIP |  |  |  |  |  |
+| 22 | 0 | Musette Accordion | WIP | CC0 | Stardream Audio |  |  |  |
 | 23 | 0 | Harmonica | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64 |  |  |
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
@@ -118,7 +118,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 73 | 0 | Piccolo Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Piccolo |  |  |
 | 74 | 0 | Transverse Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Flute |  |  |
 | 75 | 0 | Recorder | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Soprano%20Recorder |  |  |
-| 76 | 0 | Pan Flute | WIP |  |  |  |  |  |
+| 76 | 0 | Pan Flute | WIP | CC0 | Stardream Audio |  |  |  |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
 | 78 | 0 | Shakuhachi | DIY |  |  |  |  |  |
 | 79 | 0 | Whistle | TBD |  |  |  |  |  |
@@ -164,12 +164,12 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 105 | 0 | Sitar | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/105-Sitar |  | ? |
-| 106 | 0 | Banjo | TBD |  |  |  |  |  |
+| 106 | 0 | Banjo | Ownership |  |  |  |  |  |
 | 107 | 0 | Shamisen | DIY |  |  |  |  |  |
 | 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
 | 109 | 0 | Kalimba | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Plucked%20Idiophones |  |  |
 | 110 | 0 | Bagpipe | ~✅ |  | Gilles Sadowski | https://freepats.zenvoid.org/Ethnic/bagpipe.html |  |  |
-| 111 | 0 | Fiddle | ❌? |  |  |  |  |  |
+| 111 | 0 | Fiddle | ? |  |  |  |  |  |
 | 112 | 0 | Shanai | TBD |  | Narayan Bhagawan Raikar | https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/master/Discord%20GM/Melodic/112-Shanai |  | ? |
 
 ### Percussive
