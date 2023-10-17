@@ -65,12 +65,12 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Orchestra Solo
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 41 | 0 | Violin | TBD | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin | Versilian Studios LLC. |  |  |  |
+| 41 | 0 | Violin |  | TBD | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin | Versilian Studios LLC. |  |  |
 | 42 | 0 | Viola | TBD |  |  |  |  |  |
-| 43 | 0 | Cello | TBD |  | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Contrabass |  |  |  |
-| 44 | 0 | Contrabass | TBD | Versilian Studios LLC. | Versilian Studios LLC. |  |  |  |
+| 43 | 0 | Cello | TBD |  |  |  |  |  |
+| 44 | 0 | Contrabass | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Contrabass |  |  |
 | 45 | 0 | Tremolo Strings | TBD |  |  |  |  |  |
-| 46 | 0 | Pizzcato Strings | TBD | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz |  |  |  |
+| 46 | 0 | Pizzcato Strings | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Solo%20Violin/Pizz   |  |
 | 47 | 0 | Harp | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Strings/Harp |  |  |
 | 48 | 0 | Timpani | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Membranophones/Struck%20Membranophones/Timpani%201 |  |  |
 
