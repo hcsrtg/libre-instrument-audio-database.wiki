@@ -24,7 +24,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 13 | 0 | Marimba | TBD |  | Versilian Studios LLC. |  |  |  |
 | 14 | 0 | Xylophone | TBD |  | Versilian Studios LLC. |  |  |  |
 | 15 | 0 | Tubular Bell | TBD |  | Versilian Studios LLC. |  |  |  |
-| 16 | 0 | Santur | TBD | ❌ |  |  |  |  |
+| 16 | 0 | Santur | ❌ |  |  |  |  |  |
 
 ### Organ
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
