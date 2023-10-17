@@ -176,13 +176,13 @@ This is a test repo of a wiki page to show an instrument audio database.
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
 | 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
-| 114 | 0 | Agogo | TBD |  | Versilian Studios LLC. |  |  |  |
+| 114 | 0 | Agogo | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Agogo%20Bells |  |  |
 | 115 | 0 | Steel Drums | TBD |  |  |  |  |  |
-| 116 | 0 | Wood Block | TBD |  |  |  |  |  |
+| 116 | 0 | Wood Block | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Woodblock |  |  |
 | 117 | 0 | Odaiko | ❌ |  |  |  |  |  |
 | 118 | 0 | Melodic Tom 1 | TBD |  |  |  |  |  |
 | 119 | 0 | Synth Drum | TBD |  |  |  |  |  |
-| 120 | 0 | Reverse Cymbal | TBD |  |  |  |  |  |
+| 120 | 0 | Reverse Cymbal | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Clash%20Cymbals%201 |  |  |
 
 ### Sound Effect
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
