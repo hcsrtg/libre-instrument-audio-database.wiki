@@ -13,7 +13,7 @@ Accepted licenses:
 ### Piano
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Description  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
-| 1 | 0 | Acoustic Grand Piano | ✅ | Public Domain, CC0 | Alexander Holm, Versilian Studios LLC. |  |  | ✅ |
+| 1 | 0 | Acoustic Grand Piano | ✅ | Public Domain, CC0 | Alexander Holm, Versilian Studios LLC. | https://rytmenpinne.wordpress.com/sounds-and-such/salamander-grandpiano/ https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B |  | ✅ |
 | 2 | 0 | Bright Acoustic Piano | TBD |  |  |  |  |  |
 | 3 | 0 | Electric Grand Piano | TBD |  |  |  |  |  |
 | 4 | 0 | Honky-Tonk Piano | ✅ | CC0 | Piotr Barcz | https://freepats.zenvoid.org/Piano/honky-tonk-piano.html |  | ✅ |
