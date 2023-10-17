@@ -1,4 +1,4 @@
-This is a test repo of a wiki page to show an instrument audio database.
+This is a test repo of a wiki page to show an instrument audio database. Instruments need public domain equivalent licenses to be approved.
 
 # General MIDI 1
 
@@ -177,7 +177,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------ | ---------- |
 | 113 | 0 | Tinkle Bell | TBD |  |  |  |  |  |
 | 114 | 0 | Agogo | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Agogo%20Bells |  | ✅ |
-| 115 | 0 | Steel Drums | TBD |  |  |  |  |  |
+| 115 | 0 | Steel Drums | TBD |  |  | https://github.com/sfzinstruments/jlearman.SteelDrum |  |  |
 | 116 | 0 | Wood Block | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Woodblock |  | ✅ |
 | 117 | 0 | Odaiko | ❌ |  |  |  |  |  |
 | 118 | 0 | Melodic Tom 1 | TBD |  |  |  |  |  |
