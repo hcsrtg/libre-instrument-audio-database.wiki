@@ -42,7 +42,7 @@ Accepted licenses:
 | 19 | 0 | Rock Organ | TBD |  |  |  |  |  |
 | 20 | 0 | Church Organ | TBD |  |  |  |  |  |
 | 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
-| 22 | 0 | Musette Accordion | WIP | CC0 | Stardream™Audio |  |  | ✅ |
+| 22 | 0 | Musette Accordion | WIP | CC0 | Stardream™ Audio |  |  | ✅ |
 | 23 | 0 | Harmonica | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64 |  | ✅ |
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
 
@@ -91,7 +91,7 @@ Accepted licenses:
 | 52 | 0 | Synth Strings 2 | ✅ |  |  |  |  | ✅ |
 | 53 | 0 | Choir Aahs | TBD |  |  |  |  |  |
 | 54 | 0 | Voice Oohs | TBD |  |  |  |  |  |
-| 55 | 0 | Synth Voice | ✅ | CC0 | Stardream™Audio |  |  | ✅ |
+| 55 | 0 | Synth Voice | ✅ | CC0 | Stardream™ Audio |  |  | ✅ |
 | 56 | 0 | Orchestra Hit | TBD |  |  |  |  |  |
 
 
@@ -126,7 +126,7 @@ Accepted licenses:
 | 73 | 0 | Piccolo Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Piccolo |  | ✅ |
 | 74 | 0 | Transverse Flute | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Woodwinds/Flute |  | ✅ |
 | 75 | 0 | Recorder | ✅ |  | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Soprano%20Recorder |  | ✅ |
-| 76 | 0 | Pan Flute | WIP | CC0 | Stardream™Audio |  |  | ✅ |
+| 76 | 0 | Pan Flute | WIP | CC0 | Stardream™ Audio |  |  | ✅ |
 | 77 | 0 | Bottle Blow | TBD |  |  |  |  |  |
 | 78 | 0 | Shakuhachi | DIY |  |  |  |  |  |
 | 79 | 0 | Whistle | TBD |  |  |  |  |  |
