@@ -41,13 +41,13 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Guitar
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
-| 25 | 0 | Nylon-String Guitar | TBD |  |  |  |  |  |
+| 25 | 0 | Nylon-String Guitar | TBD |  | FreePats |  |  |  |
 | 26 | 0 | Steel-String Guitar | TBD |  |  |  |  |  |
 | 27 | 0 | Jazz Guitar| ❌? |  |  |  |  |  |
-| 28 | 0 | Clean Electric Guitar | TBD |  |  |  |  |  |
+| 28 | 0 | Clean Electric Guitar | TBD |  | FreePats |  |  |  |
 | 29 | 0 | Muted Electric Guitar | TBD |  |  |  |  |  |
 | 30 | 0 | Overdriven Guitar | TBD |  |  |  |  |  |
-| 31 | 0 | Distortion Guitar | TBD |  |  |  |  |  |
+| 31 | 0 | Distortion Guitar | TBD |  | FreePats |  |  |  |
 | 32 | 0 | Electric Guitar Harmonics | TBD |  |  |  |  |  |
 
 ### Bass
@@ -168,7 +168,7 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 107 | 0 | Shamisen | DIY |  |  |  |  |  |
 | 108 | 0 | Koto (Large) | ❌ |  |  |  |  |  |
 | 109 | 0 | Kalimba | TBD |  | Versilian Studios LLC. |  |  |  |
-| 110 | 0 | Bagpipe | TBD |  |  |  |  |  |
+| 110 | 0 | Bagpipe | TBD |  | Gilles Sadowski | https://freepats.zenvoid.org/Ethnic/bagpipe.html |  |  |
 | 111 | 0 | Fiddle | ❌? |  |  |  |  |  |
 | 112 | 0 | Shanai | TBD |  |  |  |  |  |
 
