@@ -93,8 +93,8 @@ This is a test repo of a wiki page to show an instrument audio database.
 | 57 | 0 | Trumpet | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet |  |  |
 | 58 | 0 | Trombone | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tenor%20Trombone |  |  |
 | 59 | 0 | Tuba | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Tuba |  |  |
-| 60 | 0 | Muted Trumpet | TBD | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet/harmonM-sus |  |  |  |
-| 61 | 0 | French Horn | TBD | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/F%20Horn |  |  |  |
+| 60 | 0 | Muted Trumpet | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/Trumpet/harmonM-sus |  |  |
+| 61 | 0 | French Horn |  | TBD |  | Versilian Studios LLC. | https://github.com/sgossner/VSCO-2-CE/tree/master/Brass/F%20Horn |
 | 62 | 0 | Brass Section 1 | ❌? |  |  |  |  |  |
 | 63 | 0 | Synth Brass 1 | TBD |  |  |  |  |  |
 | 64 | 0 | Synth Brass 2 | TBD |  |  |  |  |  |
