@@ -41,7 +41,7 @@ Accepted licenses:
 | 18 | 0 | Percussive B3 Organ | TBD |  |  |  |  |  |
 | 19 | 0 | Rock Organ | TBD |  |  |  |  |  |
 | 20 | 0 | Church Organ | TBD |  |  |  |  |  |
-| 21 | 0 | Reed Organ | TBD |  |  |  |  |  |
+| 21 | 0 | Reed Organ | ❌ |  |  |  |  |  |
 | 22 | 0 | Musette Accordion | WIP | CC0 | Stardream™ Audio |  |  | ✅ |
 | 23 | 0 | Harmonica | ✅ | CC0 | Versilian Studios LLC. | https://github.com/sgossner/VCSL/tree/master/Aerophones/Free%20Aerophones/Harmonica-Hohner-Super64 |  | ✅ |
 | 24 | 0 | Bandoneon | ❌ |  |  |  |  |  |
