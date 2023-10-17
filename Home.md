@@ -138,19 +138,60 @@ This is a test repo of a wiki page to show an instrument audio database.
 ### Synth Pad
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 89 | 0 |  | TBD |  |  |  |  |  |
+| 90 | 0 |  | TBD |  |  |  |  |  |
+| 91 | 0 |  | TBD |  |  |  |  |  |
+| 92 | 0 |  | TBD |  |  |  |  |  |
+| 93 | 0 |  | TBD |  |  |  |  |  |
+| 94 | 0 |  | TBD |  |  |  |  |  |
+| 95 | 0 |  | TBD |  |  |  |  |  |
+| 96 | 0 |  | TBD |  |  |  |  |  |
 
 ### Synth Sound FX
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 97 | 0 |  | TBD |  |  |  |  |  |
+| 98 | 0 |  | TBD |  |  |  |  |  |
+| 99 | 0 |  | TBD |  |  |  |  |  |
+| 100 | 0 |  | TBD |  |  |  |  |  |
+| 101 | 0 |  | TBD |  |  |  |  |  |
+| 102 | 0 |  | TBD |  |  |  |  |  |
+| 103 | 0 |  | TBD |  |  |  |  |  |
+| 104 | 0 |  | TBD |  |  |  |  |  |
 
 ### Ethnic
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 105 | 0 |  | TBD |  |  |  |  |  |
+| 106 | 0 |  | TBD |  |  |  |  |  |
+| 107 | 0 |  | TBD |  |  |  |  |  |
+| 108 | 0 |  | TBD |  |  |  |  |  |
+| 109 | 0 |  | TBD |  |  |  |  |  |
+| 110 | 0 |  | TBD |  |  |  |  |  |
+| 111 | 0 |  | TBD |  |  |  |  |  |
+| 112 | 0 |  | TBD |  |  |  |  |  |
 
 ### Percussive
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 112 | 0 |  | TBD |  |  |  |  |  |
+| 113 | 0 |  | TBD |  |  |  |  |  |
+| 114 | 0 |  | TBD |  |  |  |  |  |
+| 115 | 0 |  | TBD |  |  |  |  |  |
+| 116 | 0 |  | TBD |  |  |  |  |  |
+| 117 | 0 |  | TBD |  |  |  |  |  |
+| 118 | 0 |  | TBD |  |  |  |  |  |
+| 119 | 0 |  | TBD |  |  |  |  |  |
+| 120 | 0 |  | TBD |  |  |  |  |  |
 
 ### Sound Effect
 | Patch  | Bank  | Instrument  | Status  | License  | Author  | Source  | Pitch Completeness  | Verified?  |
 | ------ | ----- | ----------- | ------- | -------- | ------- | ------- | ------------------- | ---------- |
+| 121 | 0 |  | TBD |  |  |  |  |  |
+| 122 | 0 |  | TBD |  |  |  |  |  |
+| 123 | 0 |  | TBD |  |  |  |  |  |
+| 124 | 0 |  | TBD |  |  |  |  |  |
+| 125 | 0 |  | TBD |  |  |  |  |  |
+| 126 | 0 |  | TBD |  |  |  |  |  |
+| 127 | 0 |  | TBD |  |  |  |  |  |
+| 128 | 0 |  | TBD |  |  |  |  |  |
